@@ -1,0 +1,40 @@
+2026-12-26T14:36:24.379Z  Run started, released games included. 0 games already in the feed.
+2026-12-26T14:36:24.587Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-26T14:37:26.201Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-26T14:37:51.690Z  Released-games search reached; 1600 titles listed.
+2026-12-26T14:37:51.692Z  Discovery finished: 1806 candidates (169 more skipped as older than 30 days); 0 skipped as already saved or recently ruled out; checking 1806.
+2026-12-26T14:38:22.551Z  Progress: 89 of 1,806 checked; 4 new matches so far.
+2026-12-26T14:38:52.913Z  Progress: 178 of 1,806 checked; 4 new matches so far.
+2026-12-26T14:39:22.929Z  Progress: 279 of 1,806 checked; 7 new matches so far.
+2026-12-26T14:39:53.109Z  Progress: 430 of 1,806 checked; 7 new matches so far.
+2026-12-26T14:40:23.361Z  Progress: 581 of 1,806 checked; 8 new matches so far.
+2026-12-26T14:40:53.511Z  Progress: 734 of 1,806 checked; 9 new matches so far.
+2026-12-26T14:41:23.698Z  Progress: 885 of 1,806 checked; 9 new matches so far.
+2026-12-26T14:41:53.907Z  Progress: 1,033 of 1,806 checked; 10 new matches so far.
+2026-12-26T14:42:24.086Z  Progress: 1,185 of 1,806 checked; 11 new matches so far.
+2026-12-26T14:42:54.109Z  Progress: 1,336 of 1,806 checked; 11 new matches so far.
+2026-12-26T14:43:24.282Z  Progress: 1,487 of 1,806 checked; 17 new matches so far.
+2026-12-26T14:43:54.395Z  Progress: 1,637 of 1,806 checked; 18 new matches so far.
+2026-12-26T14:44:24.488Z  Progress: 1,788 of 1,806 checked; 19 new matches so far.
+2026-12-26T14:44:28.131Z  Checks: 1806 done, 220 screened out early, 56 too old, 164 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2026-12-26T14:44:28.131Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2026-12-26T14:44:28.132Z  NEW: Path of Exile 2 (453,555 players)
+2026-12-26T14:44:28.132Z  NEW: ALL PASSENGERS BUCKLE UP Demo (128,790 players)
+2026-12-26T14:44:28.132Z  NEW: Dirt Town (16,695 players)
+2026-12-26T14:44:28.132Z  NEW: Warhammer 40,000: Dawn of War IV (14,784 players)
+2026-12-26T14:44:28.132Z  NEW: Stuck On Me (12,625 players)
+2026-12-26T14:44:28.132Z  NEW: Pigeon Agents (12,509 players)
+2026-12-26T14:44:28.132Z  NEW: UNFIT Demo (7,349 players)
+2026-12-26T14:44:28.132Z  NEW: HUNGER (6,042 players)
+2026-12-26T14:44:28.132Z  NEW: Dumpster Gang (4,001 players)
+2026-12-26T14:44:28.132Z  NEW: Stuck On Me Demo (3,856 players)
+2026-12-26T14:44:28.132Z  NEW: DRAGON QUEST MONSTERS: The Withered World (3,697 players)
+2026-12-26T14:44:28.132Z  NEW: OUTLIER (2,647 players)
+2026-12-26T14:44:28.132Z  NEW: FreeStyle Football 2 (2,268 players)
+2026-12-26T14:44:28.132Z  NEW: Nobunaga Arena (2,128 players)
+2026-12-26T14:44:28.132Z  NEW: GEARSMITH (1,964 players)
+2026-12-26T14:44:28.132Z  NEW: Farmer's Diary (1,402 players)
+2026-12-26T14:44:28.132Z  NEW: Rigor Movers Demo (1,401 players)
+2026-12-26T14:44:28.132Z  NEW: Todo Crew (1,341 players)
+2026-12-26T14:44:28.132Z  NEW: Untangle The Internet Demo (1,106 players)
+2026-12-26T14:44:28.134Z  Run finished: 19 new games written to the feed; 19 remembered in total.
