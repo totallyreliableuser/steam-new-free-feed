@@ -1,0 +1,116 @@
+name: Daily Steam feed
+
+# Runs by itself every day around 17:00 Eastern European time (EET in winter, EEST in summer).
+# GitHub only understands UTC, so there are two triggers; the first step lets only the one that
+# lands on 17:xx local time continue. You can also start it by hand from the Actions tab.
+on:
+  schedule:
+    - cron: '3 14 * * *'   # 17:03 during summer time (UTC+3)
+    - cron: '3 15 * * *'   # 17:03 during winter time (UTC+2)
+  workflow_dispatch:
+
+# Never two runs at the same time (the feed memory is a single file).
+concurrency:
+  group: steam-feed
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write          # lets the job save feed.xml / state.json back into the repository
+    outputs:
+      should_run: ${{ steps.gate.outputs.should_run }}
+      scan_ok: ${{ steps.record.outputs.scan_ok }}
+    steps:
+      - name: Check the time in Eastern Europe
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          hour=$(TZ=Europe/Helsinki date +%H)
+          echo "Eastern European hour right now: $hour (trigger: $EVENT)"
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$hour" = "17" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            echo "Not 17:xx there - this trigger is skipped on purpose (the other one will run)."
+          fi
+
+      - name: Download the project
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Install Node.js
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Scan Steam and update the feed
+        id: scan
+        if: steps.gate.outputs.should_run == 'true'
+        continue-on-error: true      # even if the scan has trouble, we still save and publish what we have
+        env:
+          FEED_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/feed.xml
+        run: node steam-playtest-feed.mjs --out data --feed-url "$FEED_URL"
+
+      - name: Remember whether the scan succeeded
+        id: record
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          OUTCOME: ${{ steps.scan.outcome }}
+        run: |
+          if [ "$OUTCOME" = "success" ]; then echo "scan_ok=true" >> "$GITHUB_OUTPUT"; else echo "scan_ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Save results in the repository (this is the job's memory)
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Daily Steam scan $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Prepare the web page
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          mkdir -p _site
+          cp site/index.html _site/index.html
+          if [ -f data/feed.xml ]; then cp data/feed.xml _site/feed.xml; else echo "No feed.xml yet."; fi
+
+      - name: Upload the web page
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: scan
+    if: needs.scan.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write             # lets the job publish the page
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the feed
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Flag a problem with the scan
+        if: needs.scan.outputs.scan_ok != 'true'
+        run: |
+          echo "::error::The Steam scan reported a problem (see the 'Scan Steam and update the feed' step). The feed was still published with what is known."
+          exit 1
