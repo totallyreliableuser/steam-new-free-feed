@@ -38,3 +38,21 @@
 2026-12-26T14:44:28.132Z  NEW: Todo Crew (1,341 players)
 2026-12-26T14:44:28.132Z  NEW: Untangle The Internet Demo (1,106 players)
 2026-12-26T14:44:28.134Z  Run finished: 19 new games written to the feed; 19 remembered in total.
+2026-12-27T06:41:36.965Z  Run started, released games included. 19 games already in the feed.
+2026-12-27T06:41:37.249Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-27T06:42:38.862Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-27T06:43:02.838Z  Released-games search reached; 1550 titles listed.
+2026-12-27T06:43:02.839Z  Discovery finished: 1763 candidates (163 more skipped as older than 30 days); 209 skipped as already saved or recently ruled out; checking 1554.
+2026-12-27T06:43:32.929Z  Progress: 115 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:44:03.087Z  Progress: 266 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:44:33.095Z  Progress: 416 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:45:03.314Z  Progress: 568 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:45:33.486Z  Progress: 720 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:46:03.714Z  Progress: 871 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:46:33.884Z  Progress: 1,022 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:47:03.948Z  Progress: 1,173 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:47:34.202Z  Progress: 1,324 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:48:04.336Z  Progress: 1,475 of 1,554 checked; 0 new matches so far.
+2026-12-27T06:48:20.307Z  Checks: 1554 done, 22 screened out early, 2 too old, 20 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 4 connection failures.
+2026-12-27T06:48:20.307Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
+2026-12-27T06:48:20.308Z  Run finished: 0 new games written to the feed; 19 remembered in total.
