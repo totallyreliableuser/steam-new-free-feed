@@ -583,13 +583,19 @@ function buildFeed(state) {
     '<ttl>360</ttl>'
   ];
   if (FEED_URL) lines.push('<atom:link href="' + xmlEscape(FEED_URL) + '" rel="self" type="application/rss+xml"/>');
+  // RSS dates have whole-second precision, and many readers treat items with the same date as duplicates.
+  // So each item gets its own second, newest first (the feed is already sorted that way).
+  let previous = Infinity;
   for (const item of newest) {
     const link = 'https://store.steampowered.com/app/' + item.id + '/';
+    let when = Math.floor(item.addedAt / 1000) * 1000;
+    if (when >= previous) when = previous - 1000;
+    previous = when;
     lines.push('<item>',
       '<title>' + xmlEscape(item.name + ' \u2013 ' + numberText(item.players) + ' players') + '</title>',
       '<link>' + link + '</link>',
       '<guid isPermaLink="false">steam-app-' + item.id + '</guid>',
-      '<pubDate>' + new Date(item.addedAt).toUTCString() + '</pubDate>',
+      '<pubDate>' + new Date(when).toUTCString() + '</pubDate>',
       '<description>' + xmlEscape(itemDescription(item)) + '</description>',
       '</item>');
   }
@@ -738,7 +744,7 @@ async function scan() {
   const base = Date.now();
   found.forEach((item, i) => { item.addedAt = base - i; state.items.push(item); });
   saveState(state);
-  if (found.length || !fs.existsSync(FEED_PATH)) writeFileAtomic(FEED_PATH, buildFeed(state));
+  writeFileAtomic(FEED_PATH, buildFeed(state));   // always rebuilt, so older items also get their own dates
   log('Run finished: ' + found.length + ' new games written to the feed; ' + state.items.length + ' remembered in total.');
   return halted ? 1 : 0;
 }
