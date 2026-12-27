@@ -56,3 +56,25 @@
 2026-12-27T06:48:20.307Z  Checks: 1554 done, 22 screened out early, 2 too old, 20 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 4 connection failures.
 2026-12-27T06:48:20.307Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
 2026-12-27T06:48:20.308Z  Run finished: 0 new games written to the feed; 19 remembered in total.
+2026-12-27T18:04:57.410Z  Run started, released games included. 19 games already in the feed.
+2026-12-27T18:04:57.699Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-27T18:06:02.263Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-27T18:06:24.777Z  Released-games search reached; 1550 titles listed.
+2026-12-27T18:06:24.778Z  Discovery finished: 1777 candidates (155 more skipped as older than 30 days); 40 skipped as already saved or recently ruled out; checking 1737.
+2026-12-27T18:06:54.932Z  Progress: 89 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:07:25.387Z  Progress: 178 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:07:55.726Z  Progress: 298 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:08:25.847Z  Progress: 449 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:08:55.892Z  Progress: 599 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:09:26.045Z  Progress: 751 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:09:56.080Z  Progress: 902 of 1,737 checked; 0 new matches so far.
+2026-12-27T18:10:26.284Z  Progress: 1,053 of 1,737 checked; 1 new matches so far.
+2026-12-27T18:10:56.449Z  Progress: 1,204 of 1,737 checked; 1 new matches so far.
+2026-12-27T18:11:26.503Z  Progress: 1,355 of 1,737 checked; 2 new matches so far.
+2026-12-27T18:11:56.721Z  Progress: 1,504 of 1,737 checked; 2 new matches so far.
+2026-12-27T18:12:26.727Z  Progress: 1,653 of 1,737 checked; 2 new matches so far.
+2026-12-27T18:12:43.612Z  Checks: 1737 done, 200 screened out early, 58 too old, 142 without multiplayer, 9 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2026-12-27T18:12:43.612Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2026-12-27T18:12:43.612Z  NEW: TROLLHEIM: GNOMES (1,358 players)
+2026-12-27T18:12:43.612Z  NEW: Carrot Planet (1,089 players)
+2026-12-27T18:12:43.614Z  Run finished: 2 new games written to the feed; 21 remembered in total.
