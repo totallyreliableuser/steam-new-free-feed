@@ -78,3 +78,22 @@
 2026-12-27T18:12:43.612Z  NEW: TROLLHEIM: GNOMES (1,358 players)
 2026-12-27T18:12:43.612Z  NEW: Carrot Planet (1,089 players)
 2026-12-27T18:12:43.614Z  Run finished: 2 new games written to the feed; 21 remembered in total.
+2026-12-27T19:36:42.950Z  Run started, released games included. 21 games already in the feed.
+2026-12-27T19:36:43.144Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-27T19:37:47.821Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-27T19:38:10.399Z  Released-games search reached; 1550 titles listed.
+2026-12-27T19:38:10.400Z  Discovery finished: 1779 candidates (152 more skipped as older than 30 days); 240 skipped as already saved or recently ruled out; checking 1539.
+2026-12-27T19:38:40.949Z  Progress: 131 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:39:10.630Z  Progress: 282 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:39:40.650Z  Progress: 431 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:40:10.772Z  Progress: 583 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:40:40.814Z  Progress: 735 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:41:10.872Z  Progress: 884 of 1,539 checked; 0 new matches so far.
+2026-12-27T19:41:41.093Z  Progress: 1,036 of 1,539 checked; 1 new matches so far.
+2026-12-27T19:42:11.468Z  Progress: 1,187 of 1,539 checked; 1 new matches so far.
+2026-12-27T19:42:41.476Z  Progress: 1,338 of 1,539 checked; 1 new matches so far.
+2026-12-27T19:43:11.486Z  Progress: 1,488 of 1,539 checked; 1 new matches so far.
+2026-12-27T19:43:21.780Z  Checks: 1539 done, 3 screened out early, 2 too old, 1 without multiplayer, 10 without free version, 0 unverified, 0 without player count, 4 connection failures.
+2026-12-27T19:43:21.780Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
+2026-12-27T19:43:21.780Z  NEW: Put Out The Sun (1,012 players)
+2026-12-27T19:43:21.783Z  Run finished: 1 new games written to the feed; 22 remembered in total.

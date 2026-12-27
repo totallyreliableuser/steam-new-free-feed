@@ -5,9 +5,16 @@
 <link>https://store.steampowered.com/</link>
 <description>Recent Steam playtests, demos, betas and new releases that are free to try, have multiplayer and more than 1,000 players. Each game appears once.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 18:12:43 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:43:21 GMT</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://totallyreliableuser.github.io/steam-new-free-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Put Out The Sun – 1,012 players</title>
+<link>https://store.steampowered.com/app/5575420/</link>
+<guid isPermaLink="false">steam-app-5575420</guid>
+<pubDate>Sun, 27 Dec 2026 19:43:21 GMT</pubDate>
+<description>1,012 players right now. Multiplayer: Multi-player, Online Co-op. New build on 2026-12-13.</description>
+</item>
 <item>
 <title>TROLLHEIM: GNOMES – 1,358 players</title>
 <link>https://store.steampowered.com/app/4139890/</link>
