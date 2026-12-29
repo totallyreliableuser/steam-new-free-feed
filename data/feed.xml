@@ -5,9 +5,16 @@
 <link>https://store.steampowered.com/</link>
 <description>Recent Steam playtests, demos, betas and new releases that are free to try, have multiplayer and more than 1,000 players. Each game appears once.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:43:21 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:54:29 GMT</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://totallyreliableuser.github.io/steam-new-free-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Peel the Earth Demo – 1,795 players</title>
+<link>https://store.steampowered.com/app/5818630/</link>
+<guid isPermaLink="false">steam-app-5818630</guid>
+<pubDate>Tue, 29 Dec 2026 21:54:29 GMT</pubDate>
+<description>1,795 players right now. Multiplayer: Multi-player, Online Co-op. New build on 2026-12-28.</description>
+</item>
 <item>
 <title>Put Out The Sun – 1,012 players</title>
 <link>https://store.steampowered.com/app/5575420/</link>

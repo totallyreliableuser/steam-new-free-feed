@@ -117,3 +117,23 @@
 2026-12-29T00:16:40.778Z  Checks: 1753 done, 212 screened out early, 54 too old, 158 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 4 connection failures.
 2026-12-29T00:16:40.779Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
 2026-12-29T00:16:40.782Z  Run finished: 0 new games written to the feed; 22 remembered in total.
+2026-12-29T21:47:22.529Z  Run started, released games included. 22 games already in the feed.
+2026-12-29T21:47:22.785Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-29T21:48:27.437Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-29T21:48:51.500Z  Released-games search reached; 1600 titles listed.
+2026-12-29T21:48:51.501Z  Discovery finished: 1819 candidates (164 more skipped as older than 30 days); 190 skipped as already saved or recently ruled out; checking 1629.
+2026-12-29T21:49:22.033Z  Progress: 96 of 1,629 checked; 0 new matches so far.
+2026-12-29T21:49:52.126Z  Progress: 241 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:50:22.141Z  Progress: 392 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:50:52.195Z  Progress: 542 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:51:22.320Z  Progress: 693 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:51:52.325Z  Progress: 842 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:52:22.486Z  Progress: 994 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:52:52.575Z  Progress: 1,145 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:53:22.798Z  Progress: 1,297 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:53:53.004Z  Progress: 1,448 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:54:23.185Z  Progress: 1,599 of 1,629 checked; 1 new matches so far.
+2026-12-29T21:54:29.135Z  Checks: 1629 done, 55 screened out early, 9 too old, 46 without multiplayer, 10 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2026-12-29T21:54:29.135Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2026-12-29T21:54:29.135Z  NEW: Peel the Earth Demo (1,795 players)
+2026-12-29T21:54:29.139Z  Run finished: 1 new games written to the feed; 23 remembered in total.
