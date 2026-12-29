@@ -97,3 +97,23 @@
 2026-12-27T19:43:21.780Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
 2026-12-27T19:43:21.780Z  NEW: Put Out The Sun (1,012 players)
 2026-12-27T19:43:21.783Z  Run finished: 1 new games written to the feed; 22 remembered in total.
+2026-12-29T00:08:48.831Z  Run started, released games included. 22 games already in the feed.
+2026-12-29T00:08:49.117Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-29T00:09:53.678Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-29T00:10:16.230Z  Released-games search reached; 1550 titles listed.
+2026-12-29T00:10:16.231Z  Discovery finished: 1774 candidates (157 more skipped as older than 30 days); 21 skipped as already saved or recently ruled out; checking 1753.
+2026-12-29T00:10:46.323Z  Progress: 87 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:11:16.886Z  Progress: 175 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:11:46.918Z  Progress: 279 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:12:16.935Z  Progress: 431 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:12:46.938Z  Progress: 581 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:13:16.945Z  Progress: 731 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:13:47.112Z  Progress: 883 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:14:17.198Z  Progress: 1,034 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:14:47.229Z  Progress: 1,184 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:15:17.288Z  Progress: 1,335 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:15:47.584Z  Progress: 1,487 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:16:17.701Z  Progress: 1,638 of 1,753 checked; 0 new matches so far.
+2026-12-29T00:16:40.778Z  Checks: 1753 done, 212 screened out early, 54 too old, 158 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 4 connection failures.
+2026-12-29T00:16:40.779Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":4}.
+2026-12-29T00:16:40.782Z  Run finished: 0 new games written to the feed; 22 remembered in total.
