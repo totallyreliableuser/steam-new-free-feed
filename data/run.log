@@ -137,3 +137,24 @@
 2026-12-29T21:54:29.135Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
 2026-12-29T21:54:29.135Z  NEW: Peel the Earth Demo (1,795 players)
 2026-12-29T21:54:29.139Z  Run finished: 1 new games written to the feed; 23 remembered in total.
+2026-12-30T23:38:39.635Z  Run started, released games included. 23 games already in the feed.
+2026-12-30T23:38:39.879Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-30T23:39:44.783Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-30T23:40:08.797Z  Released-games search reached; 1600 titles listed.
+2026-12-30T23:40:08.799Z  Discovery finished: 1829 candidates (146 more skipped as older than 30 days); 21 skipped as already saved or recently ruled out; checking 1808.
+2026-12-30T23:40:39.093Z  Progress: 102 of 1,808 checked; 0 new matches so far.
+2026-12-30T23:41:09.124Z  Progress: 188 of 1,808 checked; 0 new matches so far.
+2026-12-30T23:41:39.278Z  Progress: 304 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:42:09.479Z  Progress: 455 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:42:39.495Z  Progress: 605 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:43:09.512Z  Progress: 755 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:43:39.524Z  Progress: 905 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:44:09.528Z  Progress: 1,055 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:44:39.705Z  Progress: 1,206 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:45:09.731Z  Progress: 1,356 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:45:40.122Z  Progress: 1,508 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:46:10.309Z  Progress: 1,660 of 1,808 checked; 1 new matches so far.
+2026-12-30T23:46:40.022Z  Checks: 1808 done, 185 screened out early, 47 too old, 138 without multiplayer, 7 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2026-12-30T23:46:40.022Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2026-12-30T23:46:40.022Z  NEW: Fairyland Online (1,115 players)
+2026-12-30T23:46:40.024Z  Run finished: 1 new games written to the feed; 24 remembered in total.
