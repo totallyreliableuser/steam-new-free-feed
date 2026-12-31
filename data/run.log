@@ -158,3 +158,23 @@
 2026-12-30T23:46:40.022Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
 2026-12-30T23:46:40.022Z  NEW: Fairyland Online (1,115 players)
 2026-12-30T23:46:40.024Z  Run finished: 1 new games written to the feed; 24 remembered in total.
+2026-12-31T21:18:59.530Z  Run started, released games included. 24 games already in the feed.
+2026-12-31T21:18:59.858Z  Weekly Steam chart reached; used only to order the checks.
+2026-12-31T21:20:01.498Z  Steam store search finished: 6 of 6 source searches reached.
+2026-12-31T21:20:25.597Z  Released-games search reached; 1550 titles listed.
+2026-12-31T21:20:25.598Z  Discovery finished: 1794 candidates (131 more skipped as older than 30 days); 140 skipped as already saved or recently ruled out; checking 1654.
+2026-12-31T21:20:55.707Z  Progress: 122 of 1,654 checked; 0 new matches so far.
+2026-12-31T21:21:25.678Z  Progress: 265 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:21:55.740Z  Progress: 415 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:22:25.864Z  Progress: 566 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:22:56.109Z  Progress: 717 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:23:26.176Z  Progress: 866 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:23:56.353Z  Progress: 1,017 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:24:26.376Z  Progress: 1,167 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:24:56.556Z  Progress: 1,318 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:25:26.769Z  Progress: 1,469 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:25:56.781Z  Progress: 1,619 of 1,654 checked; 1 new matches so far.
+2026-12-31T21:26:03.869Z  Checks: 1654 done, 43 screened out early, 18 too old, 25 without multiplayer, 6 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2026-12-31T21:26:03.869Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2026-12-31T21:26:03.869Z  NEW: AFK Throne (13,100 players)
+2026-12-31T21:26:03.871Z  Run finished: 1 new games written to the feed; 25 remembered in total.

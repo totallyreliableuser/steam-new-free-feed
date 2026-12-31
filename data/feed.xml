@@ -5,9 +5,16 @@
 <link>https://store.steampowered.com/</link>
 <description>Recent Steam playtests, demos, betas and new releases that are free to try, have multiplayer and more than 1,000 players. Each game appears once.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 23:46:40 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:26:03 GMT</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://totallyreliableuser.github.io/steam-new-free-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AFK Throne – 13,100 players</title>
+<link>https://store.steampowered.com/app/5588000/</link>
+<guid isPermaLink="false">steam-app-5588000</guid>
+<pubDate>Thu, 31 Dec 2026 21:26:03 GMT</pubDate>
+<description>13,100 players right now. Multiplayer: Multi-player, Online Co-op. Released on 2026-12-30.</description>
+</item>
 <item>
 <title>Fairyland Online – 1,115 players</title>
 <link>https://store.steampowered.com/app/4766400/</link>
