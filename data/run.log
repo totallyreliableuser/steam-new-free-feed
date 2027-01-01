@@ -178,3 +178,26 @@
 2026-12-31T21:26:03.869Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
 2026-12-31T21:26:03.869Z  NEW: AFK Throne (13,100 players)
 2026-12-31T21:26:03.871Z  Run finished: 1 new games written to the feed; 25 remembered in total.
+2027-01-01T21:39:48.631Z  Run started, released games included. 25 games already in the feed.
+2027-01-01T21:39:48.991Z  Weekly Steam chart reached; used only to order the checks.
+2027-01-01T21:40:50.469Z  Steam store search finished: 6 of 6 source searches reached.
+2027-01-01T21:41:14.540Z  Released-games search reached; 1550 titles listed.
+2027-01-01T21:41:14.541Z  Discovery finished: 1790 candidates (134 more skipped as older than 30 days); 21 skipped as already saved or recently ruled out; checking 1769.
+2027-01-01T21:41:45.208Z  Progress: 97 of 1,769 checked; 1 new matches so far.
+2027-01-01T21:42:14.715Z  Progress: 211 of 1,769 checked; 2 new matches so far.
+2027-01-01T21:42:44.893Z  Progress: 346 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:43:15.000Z  Progress: 497 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:43:45.149Z  Progress: 646 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:44:15.180Z  Progress: 796 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:44:45.480Z  Progress: 947 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:45:15.553Z  Progress: 1,097 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:45:45.563Z  Progress: 1,248 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:46:15.598Z  Progress: 1,398 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:46:45.731Z  Progress: 1,548 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:47:15.734Z  Progress: 1,699 of 1,769 checked; 3 new matches so far.
+2027-01-01T21:47:29.920Z  Checks: 1769 done, 141 screened out early, 36 too old, 105 without multiplayer, 8 without free version, 0 unverified, 0 without player count, 3 connection failures.
+2027-01-01T21:47:29.921Z  Request problems seen (including ones that succeeded on retry): {"steampowered.com http-429":4,"check http-404":3}.
+2027-01-01T21:47:29.921Z  NEW: UNFIT (1,419 players)
+2027-01-01T21:47:29.921Z  NEW: Flarefall Demo (1,229 players)
+2027-01-01T21:47:29.921Z  NEW: The Last Kilowatt Demo (1,161 players)
+2027-01-01T21:47:29.923Z  Run finished: 3 new games written to the feed; 28 remembered in total.

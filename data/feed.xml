@@ -5,9 +5,30 @@
 <link>https://store.steampowered.com/</link>
 <description>Recent Steam playtests, demos, betas and new releases that are free to try, have multiplayer and more than 1,000 players. Each game appears once.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:26:03 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:47:29 GMT</lastBuildDate>
 <ttl>360</ttl>
 <atom:link href="https://totallyreliableuser.github.io/steam-new-free-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>UNFIT – 1,419 players</title>
+<link>https://store.steampowered.com/app/5402540/</link>
+<guid isPermaLink="false">steam-app-5402540</guid>
+<pubDate>Fri, 01 Jan 2027 21:47:29 GMT</pubDate>
+<description>1,419 players right now. Multiplayer: Multi-player, Online PvP, Online Co-op. Released on 2027-01-01.</description>
+</item>
+<item>
+<title>Flarefall Demo – 1,229 players</title>
+<link>https://store.steampowered.com/app/5580010/</link>
+<guid isPermaLink="false">steam-app-5580010</guid>
+<pubDate>Fri, 01 Jan 2027 21:47:28 GMT</pubDate>
+<description>1,229 players right now. Multiplayer: Multi-player, Online Co-op. Released on 2026-12-31.</description>
+</item>
+<item>
+<title>The Last Kilowatt Demo – 1,161 players</title>
+<link>https://store.steampowered.com/app/5866070/</link>
+<guid isPermaLink="false">steam-app-5866070</guid>
+<pubDate>Fri, 01 Jan 2027 21:47:27 GMT</pubDate>
+<description>1,161 players right now. Multiplayer: Multi-player, Online Co-op. Released on 2027-01-01.</description>
+</item>
 <item>
 <title>AFK Throne – 13,100 players</title>
 <link>https://store.steampowered.com/app/5588000/</link>
